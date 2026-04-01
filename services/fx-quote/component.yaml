@@ -1,0 +1,5 @@
+name: fx-quote
+owner_team: ledger
+runtime: python3.9
+entrypoint: src/handler.py
+tier: standard
