@@ -1,3 +1,3 @@
 # refund-router
 
-Owned by the payments team. See `component.yaml` for runtime details.
+Refunds are retried for 72 hours before manual review.
