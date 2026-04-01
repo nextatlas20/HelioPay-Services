@@ -1,0 +1,5 @@
+name: fraud-rules
+owner_team: risk
+runtime: python3.11
+entrypoint: src/handler.py
+tier: standard
