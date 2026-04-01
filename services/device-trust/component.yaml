@@ -1,0 +1,5 @@
+name: device-trust
+owner_team: identity
+runtime: python3.11
+entrypoint: src/handler.py
+tier: standard
