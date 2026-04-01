@@ -1,0 +1,5 @@
+name: ledger-recon
+owner_team: ledger
+runtime: python3.11
+entrypoint: src/handler.py
+tier: standard
