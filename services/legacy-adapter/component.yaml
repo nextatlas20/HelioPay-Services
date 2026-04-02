@@ -1,0 +1,5 @@
+name: legacy-adapter
+owner_team: payments
+runtime: python3.11
+entrypoint: src/handler.py
+tier: standard
