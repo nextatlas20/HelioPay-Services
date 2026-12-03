@@ -1,0 +1,16 @@
+{
+  "quarter": "2026-Q2",
+  "ready": [
+    "chargeback-scan",
+    "invoice-split",
+    "refund-router"
+  ],
+  "blocked": [
+    "aml-export",
+    "device-trust",
+    "fx-quote",
+    "payout-batch"
+  ],
+  "ready_count": 3,
+  "blocked_count": 4
+}
